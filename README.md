@@ -1,6 +1,6 @@
 # 🏨 Hotel Booking Data Ecosystem: Pipeline & Dashboard
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_svg)](https://pipelinehotelbooking-cb5crae9hzdpfvh9ucb4um.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_svg)](https://pipelinehotelbooking-cb5crae9hzdpfvh9ucb4um.streamlit.app)
 [![GitHub Pages](https://img.shields.io/badge/Documentation-GitHub_Pages-blue)](https://maria2002gue.github.io/pipeline_hotel_booking/)
 
 ## 📋 Descripción del Proyecto
